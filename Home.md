@@ -32,7 +32,7 @@ The structure of the demo application is really simple. When started, you first 
 
 The views used for selecting the actual functionality are shown below:
 
-![Demo app views](https://projects.developer.nokia.com/here_launchers/files/Combined.png)
+![Demo app views](https://github.com/nokia-developer/here-launchers/raw/master/doc/Combined.png)
 
 In each view you can fill in the required fields and then press the button located at the bottom of the view to launch the handler application for the functionality.
 
@@ -44,11 +44,11 @@ Special input handling is implemented for each location (latitude/longitude) inp
 * In input, both ',' and '.' characters are accepted as decimal separators.
 * Invalid value is shown in red color. 
 
-![Number input](https://projects.developer.nokia.com/here_launchers/files/NumberInput.png)
+![Number input](https://github.com/nokia-developer/here-launchers/raw/master/doc/NumberInput.png)
 
 Additionally, there is a location selection view which can be opened by pressing the "Get" button located on the right side of the views.
 
-![Selecting location](https://projects.developer.nokia.com/here_launchers/files/SelectLocation.png)
+![Selecting location](https://github.com/nokia-developer/here-launchers/raw/master/doc/SelectLocation.png)
 
 When pressing "Ok" in the location selection, the location in which the yellow dot marker is will be set as the selected location; pressing "Cancel" will cancel the location selecting.
 
