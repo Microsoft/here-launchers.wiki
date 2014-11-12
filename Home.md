@@ -1,4 +1,4 @@
-This project is hosting the HERE Launchers API library and source codes, as well the demo application illustrating the use of the API. The documentation for the API is located at [Nokia Lumia Developer's Library](http://developer.nokia.com/Resources/Library/Lumia/#!maps-and-navigation/here-launchers/here-launchers-api-demo.html)​.
+This project is hosting the HERE Launchers API library and source codes, as well the demo application illustrating the use of the API. The documentation for the API is located at [Lumia Developer's Library](http://developer.nokia.com/Resources/Library/Lumia/#!maps-and-navigation/here-launchers/here-launchers-api-demo.html)​.
 
 ## Prerequisites ##
 
@@ -7,8 +7,8 @@ This project is hosting the HERE Launchers API library and source codes, as well
 
 ## Getting started ##
 
-* Read project's documentation in the [Nokia Lumia Developer's Library](http://developer.nokia.com/Resources/Library/Lumia/#!maps-and-navigation/here-launchers/here-launchers-api-demo.html)​.
-* Download the project or clone the Git repository, if you are interested in its inner workings: `git clone https://github.com/nokia-developer/here-launchers.git`
+* Read project's documentation in the [Lumia Developer's Library](http://developer.nokia.com/Resources/Library/Lumia/#!maps-and-navigation/here-launchers/here-launchers-api-demo.html)​.
+* Download the project or clone the Git repository, if you are interested in its inner workings: `git clone https://github.com/Microsoft/here-launchers.git`
 
 The repository has the following structure:
 * DLL: The HERE launcher library project
@@ -32,7 +32,7 @@ The structure of the demo application is really simple. When started, you first 
 
 The views used for selecting the actual functionality are shown below:
 
-![Demo app views](https://github.com/nokia-developer/here-launchers/raw/master/doc/Combined.png)
+![Demo app views](https://github.com/Microsoft/here-launchers/raw/master/doc/Combined.png)
 
 In each view you can fill in the required fields and then press the button located at the bottom of the view to launch the handler application for the functionality.
 
@@ -44,11 +44,11 @@ Special input handling is implemented for each location (latitude/longitude) inp
 * In input, both ',' and '.' characters are accepted as decimal separators.
 * Invalid value is shown in red color. 
 
-![Number input](https://github.com/nokia-developer/here-launchers/raw/master/doc/NumberInput.png)
+![Number input](https://github.com/Microsoft/here-launchers/raw/master/doc/NumberInput.png)
 
 Additionally, there is a location selection view which can be opened by pressing the "Get" button located on the right side of the views.
 
-![Selecting location](https://github.com/nokia-developer/here-launchers/raw/master/doc/SelectLocation.png)
+![Selecting location](https://github.com/Microsoft/here-launchers/raw/master/doc/SelectLocation.png)
 
 When pressing "Ok" in the location selection, the location in which the yellow dot marker is will be set as the selected location; pressing "Cancel" will cancel the location selecting.
 
